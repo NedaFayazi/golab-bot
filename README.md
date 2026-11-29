@@ -26,6 +26,7 @@ These rules are enforced through the prompt, so they depend on the model followi
 
 Older messages are summarized by the LLM to keep the context short. The summary is used only to understand follow-up questions, never as a source of medical facts. Token usage is tracked and printed at the end of the session.
 
+
 ## Setup
 
 **Prerequisites:** Python 3.10+, [Pipenv](https://pipenv.pypa.io/), an [OpenRouter](https://openrouter.ai/) API key.
@@ -36,7 +37,7 @@ Older messages are summarized by the LLM to keep the context short. The summary 
    pipenv install
    ```
 
-2. Create a `.env` file (see `.env.example`):
+2. Create a `.env` file:
 
    ```env
    OPENROUTER_API_KEY=your_key_here
